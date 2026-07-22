@@ -55,7 +55,7 @@ export default function GlobalPage() {
       </div>
 
       <footer style={styles.footer}>
-        Desenvolvido por FABRICIO DA SILVA FRANCA, para fins didáticos.
+        Desenvolvido por Fabrício da Silva França, para fins didáticos
       </footer>
     </div>
   );
@@ -98,4 +98,3 @@ const styles = {
   },
   footer: { textAlign: "center", fontSize: 11, color: "#c9c9c9", padding: "0 16px 24px" },
 };
-
